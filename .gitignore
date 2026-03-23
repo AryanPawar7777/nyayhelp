@@ -1,0 +1,24 @@
+# Build
+/target/
+build/
+
+# Logs
+*.log
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+
+# Env files
+.env
+
+# Spring config (VERY IMPORTANT)
+src/main/resources/application.properties
+src/main/resources/application.yml
+
+
+# Jar
+*.jar
