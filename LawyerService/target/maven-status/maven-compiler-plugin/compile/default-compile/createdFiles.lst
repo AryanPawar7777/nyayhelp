@@ -1,0 +1,13 @@
+com\nyayhelp\lawyerservice\dto\LawyerResponse.class
+com\nyayhelp\lawyerservice\dto\RegisterLawyerRequest.class
+com\nyayhelp\lawyerservice\exception\GlobalExceptionHandler.class
+com\nyayhelp\lawyerservice\model\Lawyer$LawyerBuilder.class
+com\nyayhelp\lawyerservice\service\LawyerService.class
+com\nyayhelp\lawyerservice\LawyerServiceApplication.class
+com\nyayhelp\lawyerservice\dto\UpdateLawyerProfileRequest.class
+com\nyayhelp\lawyerservice\dto\LawyerResponse$LawyerResponseBuilder.class
+com\nyayhelp\lawyerservice\model\Lawyer.class
+com\nyayhelp\lawyerservice\controller\LawyerController.class
+com\nyayhelp\lawyerservice\repository\LawyerRepository.class
+com\nyayhelp\lawyerservice\dto\UpdateVerificationStatusRequest.class
+com\nyayhelp\lawyerservice\model\VerificationStatus.class

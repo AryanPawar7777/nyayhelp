@@ -1,0 +1,11 @@
+D:\NyayHelp\LawyerService\src\main\java\com\nyayhelp\lawyerservice\controller\LawyerController.java
+D:\NyayHelp\LawyerService\src\main\java\com\nyayhelp\lawyerservice\repository\LawyerRepository.java
+D:\NyayHelp\LawyerService\src\main\java\com\nyayhelp\lawyerservice\dto\LawyerResponse.java
+D:\NyayHelp\LawyerService\src\main\java\com\nyayhelp\lawyerservice\dto\RegisterLawyerRequest.java
+D:\NyayHelp\LawyerService\src\main\java\com\nyayhelp\lawyerservice\dto\UpdateVerificationStatusRequest.java
+D:\NyayHelp\LawyerService\src\main\java\com\nyayhelp\lawyerservice\model\Lawyer.java
+D:\NyayHelp\LawyerService\src\main\java\com\nyayhelp\lawyerservice\dto\UpdateLawyerProfileRequest.java
+D:\NyayHelp\LawyerService\src\main\java\com\nyayhelp\lawyerservice\model\VerificationStatus.java
+D:\NyayHelp\LawyerService\src\main\java\com\nyayhelp\lawyerservice\exception\GlobalExceptionHandler.java
+D:\NyayHelp\LawyerService\src\main\java\com\nyayhelp\lawyerservice\LawyerServiceApplication.java
+D:\NyayHelp\LawyerService\src\main\java\com\nyayhelp\lawyerservice\service\LawyerService.java
